@@ -1,4 +1,34 @@
 Year,Team,Team Name,Division,Finish,W,L,Win%,RF,RA,Run Diff,Playoff
+2026,CHW,Chicago White Sox,AL Central,1,100,62,0.6173,748,608,140,Lost Division Series
+2026,CLE,Cleveland Guardians,AL Central,2,84,78,0.5185,738,705,33,Lost Wild Card Round (Wild Card)
+2026,MIN,Minnesota Twins,AL Central,3,76,86,0.4691,701,769,-68,
+2026,KC,Kansas City Royals,AL Central,4,74,88,0.4568,709,764,-55,
+2026,DET,Detroit Tigers,AL Central,5,72,90,0.4444,745,759,-14,
+2026,TB,Tampa Bay Rays,AL East,1,103,59,0.6358,816,567,249,Won World Series
+2026,TOR,Toronto Blue Jays,AL East,2,92,70,0.5679,805,699,106,Lost Wild Card Round (Wild Card)
+2026,BAL,Baltimore Orioles,AL East,3,77,85,0.4753,700,745,-45,
+2026,BOS,Boston Red Sox,AL East,4,76,86,0.4691,711,785,-74,
+2026,NYY,New York Yankees,AL East,5,64,98,0.3951,732,839,-107,
+2026,LAA,Los Angeles Angels,AL West,1,99,63,0.6111,780,687,93,Lost League Championship
+2026,OAK,Oakland Athletics,AL West,2,98,64,0.6049,723,611,112,Lost Division Series (Wild Card)
+2026,HOU,Houston Astros,AL West,3,77,85,0.4753,679,732,-53,
+2026,SEA,Seattle Mariners,AL West,4,75,87,0.4630,708,726,-18,
+2026,TEX,Texas Rangers,AL West,5,72,90,0.4444,721,838,-117,
+2026,CHC,Chicago Cubs,NL Central,1,88,74,0.5432,810,727,83,Lost World Series
+2026,PIT,Pittsburgh Pirates,NL Central,2,84,78,0.5185,735,690,45,Lost Wild Card Round (Wild Card)
+2026,MIL,Milwaukee Brewers,NL Central,3,83,79,0.5123,729,688,41,
+2026,STL,St. Louis Cardinals,NL Central,4,79,83,0.4877,745,800,-55,
+2026,CIN,Cincinnati Reds,NL Central,5,66,96,0.4074,696,889,-193,
+2026,ATL,Atlanta Braves,NL East,1,94,68,0.5802,777,658,119,Lost Division Series
+2026,NYM,New York Mets,NL East,2,90,72,0.5556,762,681,81,Lost Wild Card Round (Wild Card)
+2026,PHI,Philadelphia Phillies,NL East,3,76,86,0.4691,713,773,-60,
+2026,MIA,Miami Marlins,NL East,4,69,93,0.4259,702,836,-134,
+2026,WAS,Washington Nationals,NL East,5,66,96,0.4074,698,773,-75,
+2026,COL,Colorado Rockies,NL West,1,96,66,0.5926,817,595,222,Lost League Championship
+2026,SF,San Francisco Giants,NL West,2,88,74,0.5432,760,680,80,Lost Division Series (Wild Card)
+2026,LAD,Los Angeles Dodgers,NL West,3,77,85,0.4753,724,738,-14,
+2026,SD,San Diego Padres,NL West,4,70,92,0.4321,651,795,-144,
+2026,ARI,Arizona Diamondbacks,NL West,5,65,97,0.4012,615,793,-178,
 2022,KC,Kansas City Royals,AL Central,1,89,73,0.5494,796,711,85,Lost Wild Card Round
 2022,CHW,Chicago White Sox,AL Central,2,86,76,0.5309,737,696,41,
 2022,CLE,Cleveland Guardians,AL Central,3,84,78,0.5185,789,763,26,
@@ -10,8 +40,8 @@ Year,Team,Team Name,Division,Finish,W,L,Win%,RF,RA,Run Diff,Playoff
 2022,NYY,New York Yankees,AL East,4,81,81,0.5000,732,772,-40,
 2022,BOS,Boston Red Sox,AL East,5,67,95,0.4136,747,853,-106,
 2022,OAK,Oakland Athletics,AL West,1,92,70,0.5679,709,629,80,Lost Division Series
-2022,TEX,Texas Rangers,AL West,2,89,73,0.5494,709,627,82,Lost World Series (Wild Card)
 2022,SEA,Seattle Mariners,AL West,2,89,73,0.5494,715,641,74,Lost League Championship (Wild Card)
+2022,TEX,Texas Rangers,AL West,2,89,73,0.5494,709,627,82,Lost World Series (Wild Card)
 2022,HOU,Houston Astros,AL West,4,74,88,0.4568,665,772,-107,
 2022,LAA,Los Angeles Angels,AL West,5,60,102,0.3704,668,834,-166,
 2022,PIT,Pittsburgh Pirates,NL Central,1,96,66,0.5926,697,600,97,Lost League Championship
@@ -70,8 +100,8 @@ Year,Team,Team Name,Division,Finish,W,L,Win%,RF,RA,Run Diff,Playoff
 2020,TOR,Toronto Blue Jays,AL East,4,70,92,0.4321,665,808,-143,
 2020,BOS,Boston Red Sox,AL East,5,59,103,0.3642,650,828,-178,
 2020,TEX,Texas Rangers,AL West,1,95,67,0.5864,806,663,143,Lost Division Series
-2020,OAK,Oakland Athletics,AL West,2,93,69,0.5741,715,627,88,
 2020,LAA,Los Angeles Angels,AL West,2,93,69,0.5741,764,625,139,
+2020,OAK,Oakland Athletics,AL West,2,93,69,0.5741,715,627,88,
 2020,SEA,Seattle Mariners,AL West,4,69,93,0.4259,643,773,-130,
 2020,HOU,Houston Astros,AL West,5,65,97,0.4012,624,808,-184,
 2020,CHC,Chicago Cubs,NL Central,1,91,71,0.5617,848,754,94,Lost Division Series
@@ -86,8 +116,8 @@ Year,Team,Team Name,Division,Finish,W,L,Win%,RF,RA,Run Diff,Playoff
 2020,WAS,Washington Nationals,NL East,5,52,110,0.3210,575,841,-266,
 2020,ARI,Arizona Diamondbacks,NL West,1,93,69,0.5741,773,633,140,Won World Series
 2020,SD,San Diego Padres,NL West,2,86,76,0.5309,647,592,55,
-2020,LAD,Los Angeles Dodgers,NL West,3,85,77,0.5247,675,638,37,
 2020,COL,Colorado Rockies,NL West,3,85,77,0.5247,753,727,26,
+2020,LAD,Los Angeles Dodgers,NL West,3,85,77,0.5247,675,638,37,
 2020,SF,San Francisco Giants,NL West,5,70,92,0.4321,641,692,-51,
 2019,CHW,Chicago White Sox,AL Central,1,106,56,0.6543,911,625,286,Lost Division Series
 2019,CLE,Cleveland Indians,AL Central,2,85,77,0.5247,722,716,6,
@@ -155,8 +185,8 @@ Year,Team,Team Name,Division,Finish,W,L,Win%,RF,RA,Run Diff,Playoff
 2017,MIN,Minnesota Twins,AL Central,4,74,88,0.4568,647,757,-110,not recorded
 2017,KC,Kansas City Royals,AL Central,5,62,100,0.3827,623,781,-158,not recorded
 2017,TB,Tampa Bay Rays,AL East,1,115,47,0.7099,878,512,366,Lost World Series
-2017,BOS,Boston Red Sox,AL East,2,83,79,0.5123,786,738,48,not recorded
 2017,TOR,Toronto Blue Jays,AL East,2,83,79,0.5123,730,693,37,not recorded
+2017,BOS,Boston Red Sox,AL East,2,83,79,0.5123,786,738,48,not recorded
 2017,NYY,New York Yankees,AL East,4,68,94,0.4198,618,714,-96,not recorded
 2017,BAL,Baltimore Orioles,AL East,5,47,115,0.2901,541,882,-341,not recorded
 2017,OAK,Oakland Athletics,AL West,1,107,55,0.6605,845,644,201,not recorded
@@ -355,8 +385,8 @@ Year,Team,Team Name,Division,Finish,W,L,Win%,RF,RA,Run Diff,Playoff
 2011,WAS,Washington Nationals,NL East,4,75,87,0.4630,680,713,-33,not recorded
 2011,PHI,Philadelphia Phillies,NL East,5,66,96,0.4074,581,696,-115,not recorded
 2011,COL,Colorado Rockies,NL West,1,95,67,0.5864,703,548,155,not recorded
-2011,LAD,Los Angeles Dodgers,NL West,2,86,76,0.5309,661,656,5,not recorded
 2011,ARI,Arizona Diamondbacks,NL West,2,86,76,0.5309,753,710,43,not recorded
+2011,LAD,Los Angeles Dodgers,NL West,2,86,76,0.5309,661,656,5,not recorded
 2011,SD,San Diego Padres,NL West,4,84,78,0.5185,701,653,48,not recorded
 2011,SF,San Francisco Giants,NL West,5,78,84,0.4815,652,757,-105,not recorded
 2010,DET,Detroit Tigers,AL Central,1,90,72,0.5556,800,745,55,not recorded
@@ -404,18 +434,18 @@ Year,Team,Team Name,Division,Finish,W,L,Win%,RF,RA,Run Diff,Playoff
 2009,LAA,Anaheim Angels,AL West,3,79,83,0.4877,729,802,-73,not recorded
 2009,OAK,Oakland Athletics,AL West,4,74,88,0.4568,696,804,-108,not recorded
 2009,MIL,Milwaukee Brewers,NL Central,1,86,76,0.5309,735,727,8,not recorded
-2009,CIN,Cincinnati Reds,NL Central,2,78,84,0.4815,800,762,38,not recorded
 2009,CHC,Chicago Cubs,NL Central,2,78,84,0.4815,728,741,-13,not recorded
+2009,CIN,Cincinnati Reds,NL Central,2,78,84,0.4815,800,762,38,not recorded
 2009,HOU,Houston Astros,NL Central,4,71,91,0.4383,706,797,-91,not recorded
 2009,STL,St. Louis Cardinals,NL Central,5,70,92,0.4321,676,810,-134,not recorded
 2009,PIT,Pittsburgh Pirates,NL Central,5,70,92,0.4321,718,796,-78,not recorded
 2009,MIA,Florida Marlins,NL East,1,96,66,0.5926,855,659,196,not recorded
 2009,NYM,New York Mets,NL East,2,88,74,0.5432,799,670,129,not recorded
-2009,ATL,Atlanta Braves,NL East,3,77,85,0.4753,775,809,-34,not recorded
 2009,WAS,Washington Nationals,NL East,3,77,85,0.4753,691,720,-29,not recorded
+2009,ATL,Atlanta Braves,NL East,3,77,85,0.4753,775,809,-34,not recorded
 2009,PHI,Philadelphia Phillies,NL East,5,57,105,0.3519,583,911,-328,not recorded
-2009,COL,Colorado Rockies,NL West,1,99,63,0.6111,802,659,143,Made Playoffs (Wild Card)
 2009,ARI,Arizona Diamondbacks,NL West,1,99,63,0.6111,918,722,196,Lost World Series
+2009,COL,Colorado Rockies,NL West,1,99,63,0.6111,802,659,143,Made Playoffs (Wild Card)
 2009,SF,San Francisco Giants,NL West,3,79,83,0.4877,750,774,-24,not recorded
 2009,SD,San Diego Padres,NL West,4,74,88,0.4568,708,805,-97,not recorded
 2009,LAD,Los Angeles Dodgers,NL West,5,73,89,0.4506,712,770,-58,not recorded
@@ -430,14 +460,14 @@ Year,Team,Team Name,Division,Finish,W,L,Win%,RF,RA,Run Diff,Playoff
 2008,TOR,Toronto Blue Jays,AL East,3,87,75,0.5370,874,823,51,not recorded
 2008,NYY,New York Yankees,AL East,5,71,91,0.4383,719,843,-124,not recorded
 2008,LAA,Los Angeles Angels,AL West,1,92,70,0.5679,799,722,77,not recorded
-2008,TEX,Texas Rangers,AL West,2,88,75,0.5399,856,758,98,not recorded
 2008,OAK,Oakland Athletics,AL West,2,88,75,0.5399,894,770,124,not recorded
+2008,TEX,Texas Rangers,AL West,2,88,75,0.5399,856,758,98,not recorded
 2008,SEA,Seattle Mariners,AL West,4,63,99,0.3889,679,830,-151,not recorded
 2008,CIN,Cincinnati Reds,NL Central,1,94,68,0.5802,883,746,137,not recorded
 2008,CHC,Chicago Cubs,NL Central,2,88,74,0.5432,850,797,53,not recorded
 2008,MIL,Milwaukee Brewers,NL Central,2,88,74,0.5432,785,767,18,not recorded
-2008,STL,St. Louis Cardinals,NL Central,4,76,86,0.4691,766,816,-50,not recorded
 2008,HOU,Houston Astros,NL Central,4,76,86,0.4691,757,802,-45,not recorded
+2008,STL,St. Louis Cardinals,NL Central,4,76,86,0.4691,766,816,-50,not recorded
 2008,PIT,Pittsburgh Pirates,NL Central,6,64,98,0.3951,726,924,-198,not recorded
 2008,NYM,New York Mets,NL East,1,98,64,0.6049,845,719,126,not recorded
 2008,MIA,Florida Marlins,NL East,2,90,72,0.5556,779,728,51,not recorded
@@ -480,12 +510,12 @@ Year,Team,Team Name,Division,Finish,W,L,Win%,RF,RA,Run Diff,Playoff
 2007,ARI,Arizona Diamondbacks,NL West,4,77,85,0.4753,809,898,-89,not recorded
 2007,SF,San Francisco Giants,NL West,5,75,87,0.4630,814,906,-92,not recorded
 2006,MIN,Minnesota Twins,AL Central,1,94,68,0.5802,856,728,128,not recorded
-2006,KC,Kansas City Royals,AL Central,2,80,82,0.4938,791,823,-32,not recorded
 2006,CLE,Cleveland Indians,AL Central,2,80,82,0.4938,796,823,-27,not recorded
+2006,KC,Kansas City Royals,AL Central,2,80,82,0.4938,791,823,-32,not recorded
 2006,CHW,Chicago White Sox,AL Central,4,67,95,0.4136,763,891,-128,not recorded
 2006,DET,Detroit Tigers,AL Central,5,62,100,0.3827,707,888,-181,not recorded
-2006,NYY,New York Yankees,AL East,1,92,70,0.5679,900,795,105,Made Playoffs (Wild Card)
 2006,TOR,Toronto Blue Jays,AL East,1,92,70,0.5679,931,774,157,Won World Series
+2006,NYY,New York Yankees,AL East,1,92,70,0.5679,900,795,105,Made Playoffs (Wild Card)
 2006,TB,Tampa Bay Devil Rays,AL East,3,91,71,0.5617,777,688,89,not recorded
 2006,BOS,Boston Red Sox,AL East,4,85,77,0.5247,832,778,54,not recorded
 2006,BAL,Baltimore Orioles,AL East,5,71,91,0.4383,744,849,-105,not recorded
@@ -511,8 +541,8 @@ Year,Team,Team Name,Division,Finish,W,L,Win%,RF,RA,Run Diff,Playoff
 2006,ARI,Arizona Diamondbacks,NL West,5,62,100,0.3827,739,877,-138,not recorded
 2005,MIN,Minnesota Twins,AL Central,1,88,74,0.5432,851,791,60,not recorded
 2005,CLE,Cleveland Indians,AL Central,2,80,82,0.4938,822,748,74,not recorded
-2005,KC,Kansas City Royals,AL Central,3,78,84,0.4815,793,827,-34,not recorded
 2005,DET,Detroit Tigers,AL Central,3,78,84,0.4815,844,823,21,not recorded
+2005,KC,Kansas City Royals,AL Central,3,78,84,0.4815,793,827,-34,not recorded
 2005,CHW,Chicago White Sox,AL Central,5,68,94,0.4198,749,876,-127,not recorded
 2005,BOS,Boston Red Sox,AL East,1,99,63,0.6111,900,715,185,Won World Series
 2005,TOR,Toronto Blue Jays,AL East,2,97,65,0.5988,892,754,138,Made Playoffs (Wild Card)
@@ -542,8 +572,8 @@ Year,Team,Team Name,Division,Finish,W,L,Win%,RF,RA,Run Diff,Playoff
 2004,MIN,Minnesota Twins,AL Central,1,87,75,0.5370,798,716,82,not recorded
 2004,CLE,Cleveland Indians,AL Central,2,81,81,0.5000,799,757,42,not recorded
 2004,CHW,Chicago White Sox,AL Central,3,80,82,0.4938,684,760,-76,not recorded
-2004,DET,Detroit Tigers,AL Central,4,67,95,0.4136,738,823,-85,not recorded
 2004,KC,Kansas City Royals,AL Central,4,67,95,0.4136,783,855,-72,not recorded
+2004,DET,Detroit Tigers,AL Central,4,67,95,0.4136,738,823,-85,not recorded
 2004,TOR,Toronto Blue Jays,AL East,1,103,59,0.6358,922,712,210,not recorded
 2004,BOS,Boston Red Sox,AL East,2,94,68,0.5802,821,685,136,Made Playoffs (Wild Card)
 2004,NYY,New York Yankees,AL East,3,93,69,0.5741,910,748,162,not recorded
