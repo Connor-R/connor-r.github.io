@@ -1,7 +1,7 @@
 year,owner,league_name,Details,finish,pick,W,L,T,PF,PA,Moves,PtsPct,xTitles,xSackos,PF_z,zStrength,xRank,RankDiff,xPtsPct,PtsPctDiff,PA_z,PA_zStrength,xPA,PA_DIFF,draft_z,draft_zStrength,PF+,PA+,seasons,Playoffs,Podiums,Titles,Sackos,std_finish,total_W,total_L,total_PF,total_PA,team_name
 Total,Casey Mangan,Jameses-nfl,"Casey Mangan - Jameses (nfl)
 
-#n/a (2026, pick #2, 64 draft_zStrength, 7-7, 0.70 PF_z, 76 zStrength, 104 PF+, 4.8 xRank, 0.11 xTitles, 0.02 xSackos)
+# (2026, pick #2, 64 draft_zStrength, 7-7, 0.70 PF_z, 76 zStrength, 104 PF+, 4.8 xRank, 0.11 xTitles, 0.02 xSackos)
 	-Kumbaya Malort 
 
  #6 (2025, pick #5, 65 draft_zStrength, 7-7, 1.43 PF_z, 92 zStrength, 105 PF+, 3.0 xRank, 0.28 xTitles, 0.01 xSackos)
@@ -35,7 +35,7 @@ Total,Casey Mangan,Jameses-nfl,"Casey Mangan - Jameses (nfl)
 	-Casetrain 4th Place!!!! 
 
  #6 (2015, pick #10, 7-6, -0.14 PF_z, 44 zStrength, 99 PF+, 6.9 xRank, 0.03 xTitles, 0.06 xSackos)
-	-Precious McNutty ",6.8,8.1,6.5,6.9,0.0,1393.37,1400.71,27.9,0.486,0.98,1.07,-0.01,51,6.6,0.3,0.498,0.013,0.04,51,1397.7,32.9,-0.32,40,100,100,11 (2015 - 2025),6,1,0,1,2.8,72,76,15327.09,15407.85,"Precious McNutty
+	-Precious McNutty ",6.8,7.6,6.6,6.9,0.0,1402.77,1407.88,28.0,0.488,1.10,1.10,0.04,53,6.4,0.3,0.506,0.020,0.08,52,1401.6,75.0,-0.22,43,100,100,12 (2015 - 2026),6,1,0,1,2.8,79,83,16833.30,16894.52,"Precious McNutty
 Casetrain 4th Place!!!!
 Casetrain Spicetrain
 Casey and the Trainspotters
@@ -48,7 +48,7 @@ Cocaine Train
 Kumbaya Malort"
 Total,Connor Reed,Jameses-nfl,"Connor Reed - Jameses (nfl)
 
-#n/a (2026, pick #12, 74 draft_zStrength, 8-6, 1.07 PF_z, 86 zStrength, 106 PF+, 3.8 xRank, 0.18 xTitles, 0.02 xSackos)
+# (2026, pick #12, 74 draft_zStrength, 8-6, 1.07 PF_z, 86 zStrength, 106 PF+, 3.8 xRank, 0.18 xTitles, 0.02 xSackos)
 	-6 7 
 
  #7 (2025, pick #1, 83 draft_zStrength, 6-8, -0.62 PF_z, 27 zStrength, 98 PF+, 8.1 xRank, 0.02 xTitles, 0.11 xSackos)
@@ -82,7 +82,7 @@ Total,Connor Reed,Jameses-nfl,"Connor Reed - Jameses (nfl)
 	-A Grizzly Bear 
 
  #9 (2015, pick #1, 5-8, 0.77 PF_z, 78 zStrength, 107 PF+, 4.6 xRank, 0.12 xTitles, 0.02 xSackos)
-	-Wu Tang Financial ",5.0,6.8,6.8,6.6,0.0,1450.54,1447.87,33.6,0.507,1.71,0.64,0.47,63,5.4,-0.4,0.562,0.051,0.77,70,1392.5,608.7,-0.12,47,104,104,11 (2015 - 2025),6,6,1.5,0,3.2,75,73,15955.94,15926.55,"Wu Tang Financial
+	-Wu Tang Financial ",5.0,7.3,6.9,6.6,0.0,1457.68,1447.37,33.7,0.512,1.89,0.66,0.52,65,5.2,-0.4,0.569,0.053,0.71,69,1396.6,608.6,-0.01,51,104,104,12 (2015 - 2026),6,6,1.5,0,3.2,83,79,17492.21,17368.43,"Wu Tang Financial
 A Grizzly Bear
 Ryan Edwards
 The ANTZ
@@ -96,7 +96,7 @@ rome odunzer I hardly know her
 6 7"
 Total,Danny Noonan,Jameses-nfl,"Danny Noonan - Jameses (nfl)
 
-#n/a (2026, pick #6, 65 draft_zStrength, 9-5, -1.14 PF_z, 13 zStrength, 94 PF+, 9.3 xRank, 0.01 xTitles, 0.18 xSackos)
+# (2026, pick #6, 65 draft_zStrength, 9-5, -1.14 PF_z, 13 zStrength, 94 PF+, 9.3 xRank, 0.01 xTitles, 0.18 xSackos)
 	-Fantastic Men 
 
  #2 (2025, pick #11, 78 draft_zStrength, 8-6, -0.12 PF_z, 45 zStrength, 100 PF+, 6.8 xRank, 0.03 xTitles, 0.06 xSackos)
@@ -130,11 +130,11 @@ Total,Danny Noonan,Jameses-nfl,"Danny Noonan - Jameses (nfl)
 	-Fantastic Men 
 
  #7 (2015, pick #6, 6-7, 0.47 PF_z, 68 zStrength, 104 PF+, 5.4 xRank, 0.08 xTitles, 0.03 xSackos)
-	-Fantastic Men ",7.6,5.3,5.6,7.8,0.0,1328.14,1425.52,16.1,0.419,0.42,1.42,-0.50,36,7.8,-0.2,0.433,0.015,0.28,56,1403.7,240.4,0.39,61,95,102,11 (2015 - 2025),4,3,0.5,2,3.8,62,86,14609.51,15680.74,"Fantastic Men
+	-Fantastic Men ",7.6,5.3,5.9,7.6,0.0,1330.63,1422.64,16.8,0.438,0.43,1.59,-0.55,34,7.9,-0.2,0.426,-0.011,0.20,54,1408.2,173.2,0.39,62,95,101,12 (2015 - 2026),4,3,0.5,2,3.8,71,91,15967.56,17071.62,"Fantastic Men
 Fantastisch Mensch"
 Total,Donovan Sheridan,Jameses-nfl,"Donovan Sheridan - Jameses (nfl)
 
-#n/a (2026, pick #11, 69 draft_zStrength, 4-10, -0.58 PF_z, 28 zStrength, 97 PF+, 7.9 xRank, 0.02 xTitles, 0.10 xSackos)
+# (2026, pick #11, 69 draft_zStrength, 4-10, -0.58 PF_z, 28 zStrength, 97 PF+, 7.9 xRank, 0.02 xTitles, 0.10 xSackos)
 	-Turn On The JJettas 
 
  #3 (2025, pick #10, 65 draft_zStrength, 11-3, 1.44 PF_z, 92 zStrength, 105 PF+, 2.9 xRank, 0.28 xTitles, 0.01 xSackos)
@@ -168,7 +168,7 @@ Total,Donovan Sheridan,Jameses-nfl,"Donovan Sheridan - Jameses (nfl)
 	-Kill or Be killed 
 
  #5 (2015, pick #4, 6-7, 0.77 PF_z, 78 zStrength, 107 PF+, 4.6 xRank, 0.12 xTitles, 0.02 xSackos)
-	-Kill or Be killed ",5.0,6.2,7.8,5.6,0.0,1439.79,1356.20,22.5,0.581,1.24,0.50,0.45,65,5.4,-0.4,0.560,-0.020,-0.50,34,1393.5,-410.5,-0.06,50,103,97,11 (2015 - 2025),8,3,1,0,2.5,86,62,15837.68,14918.20,"Kill or Be killed
+	-Kill or Be killed ",5.0,6.6,7.5,6.0,0.0,1436.75,1370.67,22.0,0.556,1.26,0.60,0.37,62,5.6,-0.4,0.549,-0.007,-0.39,38,1398.6,-334.7,0.02,52,103,98,12 (2015 - 2026),8,3,1,0,2.5,90,72,17240.98,16448.01,"Kill or Be killed
 Tickle Me ELMO
 Cummin for your ASS
 Oahu Hippity Hopkins
@@ -180,7 +180,7 @@ Puka Round and Find Out
 Turn On The JJettas"
 Total,Greg Ebert,Jameses-nfl,"Greg Ebert - Jameses (nfl)
 
-#n/a (2026, pick #8, 88 draft_zStrength, 10-4, 0.72 PF_z, 77 zStrength, 104 PF+, 4.7 xRank, 0.12 xTitles, 0.02 xSackos)
+# (2026, pick #8, 88 draft_zStrength, 10-4, 0.72 PF_z, 77 zStrength, 104 PF+, 4.7 xRank, 0.12 xTitles, 0.02 xSackos)
 	-Pain is a Circle 
 
  #11 (2025, pick #9, 68 draft_zStrength, 5-9, -0.18 PF_z, 43 zStrength, 99 PF+, 7.0 xRank, 0.03 xTitles, 0.07 xSackos)
@@ -214,7 +214,7 @@ Total,Greg Ebert,Jameses-nfl,"Greg Ebert - Jameses (nfl)
 	-Life is Impermanent 
 
  #3 (2015, pick #3, 7-6, -0.55 PF_z, 29 zStrength, 95 PF+, 7.9 xRank, 0.02 xTitles, 0.10 xSackos)
-	-GREGADELPHIA GREG'S ",6.7,6.2,6.6,6.8,0.0,1379.32,1366.67,20.4,0.493,0.49,0.97,-0.23,43,7.1,-0.4,0.469,-0.024,-0.49,39,1399.0,-355.7,0.54,67,99,98,11 (2015 - 2025),6,3,0,2,3.7,73,75,15172.57,15033.37,"GREGADELPHIA GREG'S
+	-GREGADELPHIA GREG'S ",6.7,6.3,6.9,6.6,0.0,1390.05,1360.04,19.7,0.512,0.60,0.99,-0.15,46,6.9,-0.4,0.480,-0.032,-0.60,36,1402.8,-513.0,0.64,70,99,97,12 (2015 - 2026),6,3,0,2,3.7,83,79,16680.58,16320.50,"GREGADELPHIA GREG'S
 Life is Impermanent
 Stand-Up Comedians
 TOO MANY COOKS
@@ -227,7 +227,7 @@ Academic Weapons
 Pain is a Circle"
 Total,James McKenna,Jameses-nfl,"James McKenna - Jameses (nfl)
 
-#n/a (2026, pick #4, 3 draft_zStrength, 7-7, -0.59 PF_z, 28 zStrength, 97 PF+, 8.0 xRank, 0.02 xTitles, 0.10 xSackos)
+# (2026, pick #4, 3 draft_zStrength, 7-7, -0.59 PF_z, 28 zStrength, 97 PF+, 8.0 xRank, 0.02 xTitles, 0.10 xSackos)
 	-Hit Squad 
 
  #4 (2025, pick #8, 36 draft_zStrength, 9-5, 1.22 PF_z, 89 zStrength, 104 PF+, 3.5 xRank, 0.22 xTitles, 0.01 xSackos)
@@ -261,11 +261,11 @@ Total,James McKenna,Jameses-nfl,"James McKenna - Jameses (nfl)
 	-Hit Squad 
 
  #8 (2015, pick #7, 6-7, 0.26 PF_z, 60 zStrength, 102 PF+, 5.9 xRank, 0.06 xTitles, 0.04 xSackos)
-	-Hit Squad ",7.2,6.9,6.9,6.5,0.0,1393.90,1387.71,23.5,0.514,0.82,0.77,0.05,52,6.4,0.8,0.507,-0.005,-0.10,46,1397.7,-109.8,-0.38,37,100,99,11 (2015 - 2025),6,0,0,0.5,2.5,76,72,15332.92,15264.84,"Hit Squad
+	-Hit Squad ",7.2,6.7,6.9,6.6,0.0,1394.58,1392.59,23.5,0.512,0.84,0.87,0.00,50,6.5,0.8,0.500,-0.012,-0.10,46,1402.4,-117.6,-0.60,32,100,99,12 (2015 - 2026),6,0,0,0.5,2.5,83,79,16734.92,16711.11,"Hit Squad
 Hotgod Squad"
 Total,Kevin Mangan,Jameses-nfl,"Kevin Mangan - Jameses (nfl)
 
-#n/a (2026, pick #9, 16 draft_zStrength, 10-4, -0.13 PF_z, 45 zStrength, 99 PF+, 6.8 xRank, 0.03 xTitles, 0.06 xSackos)
+# (2026, pick #9, 16 draft_zStrength, 10-4, -0.13 PF_z, 45 zStrength, 99 PF+, 6.8 xRank, 0.03 xTitles, 0.06 xSackos)
 	-Butt Calves 
 
  #12 (2025, pick #12, 4 draft_zStrength, 5-9, -1.65 PF_z, 5 zStrength, 94 PF+, 10.6 xRank, 0.00 xTitles, 0.28 xSackos)
@@ -299,7 +299,7 @@ Total,Kevin Mangan,Jameses-nfl,"Kevin Mangan - Jameses (nfl)
 	-LloydGreg EbertMusser 
 
  #11 (2015, pick #9, 5-8, -0.85 PF_z, 20 zStrength, 93 PF+, 8.6 xRank, 0.01 xTitles, 0.13 xSackos)
-	-Kirkshire Mang All Day FC ",7.5,8.0,6.4,7.1,0.0,1393.53,1430.30,24.5,0.473,1.09,1.14,-0.11,46,6.8,0.7,0.485,0.012,0.39,60,1397.7,358.6,-0.78,25,100,102,11 (2015 - 2025),4,2,2,1,3.8,70,78,15328.87,15733.35,"Kirkshire Mang All Day FC
+	-Kirkshire Mang All Day FC ",7.5,8.1,6.7,6.8,0.0,1397.35,1420.33,24.0,0.494,1.13,1.21,-0.11,46,6.8,0.7,0.485,-0.008,0.22,55,1402.1,218.4,-0.81,23,100,101,12 (2015 - 2026),4,2,2,1,3.8,80,82,16768.18,17043.91,"Kirkshire Mang All Day FC
 LloydGreg EbertMusser
 Return of the Macdaddy McKevn
 Kevin and the Jellyspotters
@@ -313,7 +313,7 @@ Purple Reign
 Butt Calves"
 Total,Kyle McNulty,Jameses-nfl,"Kyle McNulty - Jameses (nfl)
 
-#n/a (2026, pick #3, 32 draft_zStrength, 5-9, -0.97 PF_z, 17 zStrength, 95 PF+, 8.9 xRank, 0.01 xTitles, 0.15 xSackos)
+# (2026, pick #3, 32 draft_zStrength, 5-9, -0.97 PF_z, 17 zStrength, 95 PF+, 8.9 xRank, 0.01 xTitles, 0.15 xSackos)
 	-LOVELAND IS DOWN 
 
  #10 (2025, pick #2, 92 draft_zStrength, 6-8, -1.29 PF_z, 10 zStrength, 96 PF+, 9.7 xRank, 0.01 xTitles, 0.20 xSackos)
@@ -347,7 +347,7 @@ Total,Kyle McNulty,Jameses-nfl,"Kyle McNulty - Jameses (nfl)
 	-Remember the Titans 
 
  #2 (2015, pick #2, 12-1, 2.11 PF_z, 98 zStrength, 118 PF+, 1.3 xRank, 0.53 xTitles, 0.00 xSackos)
-	-The Great Cornjulio ",6.1,4.4,7.4,6.1,0.0,1399.16,1342.77,34.8,0.547,1.31,1.17,-0.04,48,6.6,-0.5,0.495,-0.052,-0.56,36,1397.2,-598.7,0.86,75,100,96,11 (2015 - 2025),6,4,1,1,3.8,81,67,15390.77,14770.43,"The Great Cornjulio
+	-The Great Cornjulio ",6.1,4.3,7.2,6.3,0.0,1396.86,1354.69,36.6,0.531,1.32,1.32,-0.12,45,6.8,-0.5,0.484,-0.047,-0.48,38,1402.2,-569.8,0.67,68,100,97,12 (2015 - 2026),6,4,1,1,3.8,86,76,16762.29,16256.24,"The Great Cornjulio
 Remember the Titans
 Flash... AAHHHHHH!!
 Big Nick Chubb
@@ -359,7 +359,7 @@ Off Constantly
 LOVELAND IS DOWN"
 Total,Matt Abraham,Jameses-nfl,"Matt Abraham - Jameses (nfl)
 
-#n/a (2026, pick #10, 17 draft_zStrength, 5-9, -0.15 PF_z, 44 zStrength, 99 PF+, 6.9 xRank, 0.03 xTitles, 0.06 xSackos)
+# (2026, pick #10, 17 draft_zStrength, 5-9, -0.15 PF_z, 44 zStrength, 99 PF+, 6.9 xRank, 0.03 xTitles, 0.06 xSackos)
 	-Pengwinners 
 
  #9 (2025, pick #7, 39 draft_zStrength, 7-7, -0.46 PF_z, 32 zStrength, 98 PF+, 7.7 xRank, 0.02 xTitles, 0.09 xSackos)
@@ -393,7 +393,7 @@ Total,Matt Abraham,Jameses-nfl,"Matt Abraham - Jameses (nfl)
 	-Gold Team Rules!! 
 
  #1 (2015, pick #5, 7-6, -0.13 PF_z, 45 zStrength, 99 PF+, 6.8 xRank, 0.03 xTitles, 0.06 xSackos)
-	-Gold Team Rules!! ",6.9,6.9,6.9,6.5,0.0,1430.02,1384.53,35.1,0.514,1.07,0.59,0.24,56,5.9,0.9,0.531,0.017,-0.04,48,1394.4,-108.5,0.25,58,102,99,11 (2015 - 2025),5,3,1,0.5,3.3,76,72,15730.17,15229.83,"Gold Team Rules!!
+	-Gold Team Rules!! ",6.9,7.2,6.8,6.8,0.0,1430.66,1401.03,33.3,0.500,1.10,0.66,0.20,55,6.0,0.9,0.527,0.026,0.08,52,1399.1,23.3,0.07,52,102,100,12 (2015 - 2026),5,3,1,0.5,3.3,81,81,17167.90,16812.41,"Gold Team Rules!!
 The Golden Gods
 The Blair Walsh Project
 Restroom Fireworks
@@ -408,7 +408,7 @@ Total,Mitchell Vierhus,Jameses-nfl,"Mitchell Vierhus - Jameses (nfl)
 	-U can run, but you can't Hyde ",10.0,11.0,3.0,10.0,0.0,963.80,1267.10,10.0,0.231,0.00,0.39,-2.05,2,11.6,-1.6,0.226,-0.005,1.18,88,1190.0,77.1,,,82,107,1 (2015 - 2015),0,0,0,0,0.0,3,10,963.80,1267.10,"U can run, but you can't Hyde"
 Total,Sean Musser,Jameses-nfl,"Sean Musser - Jameses (nfl)
 
-#n/a (2026, pick #1, 96 draft_zStrength, 7-7, 1.77 PF_z, 96 zStrength, 110 PF+, 2.1 xRank, 0.40 xTitles, 0.01 xSackos)
+# (2026, pick #1, 96 draft_zStrength, 7-7, 1.77 PF_z, 96 zStrength, 110 PF+, 2.1 xRank, 0.40 xTitles, 0.01 xSackos)
 	-The Lloyd Gibbs the Loid Takes 
 
  #8 (2025, pick #6, 17 draft_zStrength, 7-7, -0.82 PF_z, 20 zStrength, 97 PF+, 8.6 xRank, 0.01 xTitles, 0.13 xSackos)
@@ -442,7 +442,7 @@ Total,Sean Musser,Jameses-nfl,"Sean Musser - Jameses (nfl)
 	-The Miami Dolphins 
 
  #4 (2015, pick #8, 8-5, 0.22 PF_z, 59 zStrength, 102 PF+, 6.0 xRank, 0.06 xTitles, 0.04 xSackos)
-	-Lloyds' Failures ",6.8,6.1,6.6,6.8,0.0,1378.26,1394.86,53.8,0.493,0.55,1.00,-0.25,41,7.1,-0.3,0.466,-0.028,-0.21,43,1399.1,-46.8,-0.64,31,99,99,11 (2015 - 2025),5,1,1,0,2.8,73,75,15160.89,15343.49,"Lloyds' Failures
+	-Lloyds' Failures ",6.8,5.7,6.7,6.8,0.0,1396.10,1409.47,55.2,0.494,0.95,1.00,-0.09,46,6.7,-0.3,0.489,-0.006,-0.07,47,1402.3,86.6,-0.29,40,100,100,12 (2015 - 2026),5,1,1,0,2.8,80,82,16753.25,16913.67,"Lloyds' Failures
 The Miami Dolphins
 Give Em The Ol Razzle Dazzle
 Yipee Ki Yay Justin Tucker
@@ -454,7 +454,7 @@ Waddle baby, Waddle baby
 The Lloyd Gibbs the Loid Takes"
 Total,Trevor Carney,Jameses-nfl,"Trevor Carney - Jameses (nfl)
 
-#n/a (2026, pick #7, 64 draft_zStrength, 5-9, -1.68 PF_z, 5 zStrength, 91 PF+, 10.7 xRank, 0.00 xTitles, 0.29 xSackos)
+# (2026, pick #7, 64 draft_zStrength, 5-9, -1.68 PF_z, 5 zStrength, 91 PF+, 10.7 xRank, 0.00 xTitles, 0.29 xSackos)
 	-The Hall Monitor 
 
  #5 (2025, pick #3, 4 draft_zStrength, 8-6, 0.27 PF_z, 61 zStrength, 101 PF+, 5.8 xRank, 0.06 xTitles, 0.04 xSackos)
@@ -485,11 +485,11 @@ Total,Trevor Carney,Jameses-nfl,"Trevor Carney - Jameses (nfl)
 	-Hot Fuzz 
 
  #7 (2016, pick #10, 5-8, 0.48 PF_z, 68 zStrength, 104 PF+, 5.3 xRank, 0.08 xTitles, 0.03 xSackos)
-	-Hot Fuzz ",6.1,6.7,7.3,6.2,0.0,1433.53,1425.07,35.0,0.541,0.78,0.65,0.17,58,6.1,0.0,0.523,-0.018,-0.01,50,1418.8,63.2,-0.96,20,101,100,10 (2016 - 2025),5,4,1,2,3.8,73,62,14335.32,14250.65,"Hot Fuzz
+	-Hot Fuzz ",6.1,6.7,7.1,6.5,0.0,1422.74,1427.66,31.8,0.523,0.78,0.94,0.00,53,6.5,0.0,0.500,-0.024,-0.01,50,1422.7,54.8,-0.77,26,100,100,11 (2016 - 2026),5,4,1,2,3.8,78,71,15650.15,15704.29,"Hot Fuzz
 The Hall Monitor"
 Total,Tyler Edwards,Jameses-nfl,"Tyler Edwards - Jameses (nfl)
 
-#n/a (2026, pick #5, 19 draft_zStrength, 7-7, 0.96 PF_z, 83 zStrength, 105 PF+, 4.1 xRank, 0.16 xTitles, 0.02 xSackos)
+# (2026, pick #5, 19 draft_zStrength, 7-7, 0.96 PF_z, 83 zStrength, 105 PF+, 4.1 xRank, 0.16 xTitles, 0.02 xSackos)
 	-TOADAL DOMINATION 
 
  #1 (2025, pick #4, 79 draft_zStrength, 5-9, 0.79 PF_z, 79 zStrength, 103 PF+, 4.6 xRank, 0.13 xTitles, 0.02 xSackos)
@@ -523,20 +523,20 @@ Total,Tyler Edwards,Jameses-nfl,"Tyler Edwards - Jameses (nfl)
 	-TOADAL DOMINATION 
 
  #12 (2015, pick #12, 6-7, -0.86 PF_z, 19 zStrength, 92 PF+, 8.7 xRank, 0.01 xTitles, 0.14 xSackos)
-	-Wu Tang Liquidation ",6.0,6.1,6.2,7.3,0.0,1391.58,1420.55,23.9,0.459,1.32,1.22,-0.03,49,6.6,-0.6,0.496,0.038,0.33,62,1397.9,249.2,1.22,88,99,102,11 (2015 - 2025),5,3,2,1,3.7,68,80,15307.33,15626.07,"Wu Tang Liquidation
+	-Wu Tang Liquidation ",6.0,6.0,6.3,7.3,0.0,1402.89,1419.80,23.2,0.463,1.48,1.24,0.06,52,6.4,-0.6,0.507,0.046,0.27,60,1401.6,218.0,0.92,78,100,101,12 (2015 - 2026),5,3,2,1,3.7,75,87,16834.64,17037.56,"Wu Tang Liquidation
 TOADAL DOMINATION"
-2026,Casey Mangan,Jameses-nfl,,n/a,2,7,7,0,1506.21,1486.67,29,0.500,0.11,0.02,0.70,76,4.8,,0.594,0.094,0.48,68,1444.6,42.1,0.35,64,104,103,,,,,,,,,,,Kumbaya Malort
-2026,Connor Reed,Jameses-nfl,,n/a,12,8,6,0,1536.27,1441.88,30,0.571,0.18,0.02,1.07,86,3.8,,0.644,0.072,0.00,50,1441.9,0.0,0.65,74,106,100,,,,,,,,,,,6 7
-2026,Danny Noonan,Jameses-nfl,,n/a,6,9,5,0,1358.05,1390.88,22,0.643,0.01,0.18,-1.14,13,9.3,,0.348,-0.295,-0.76,22,1458.1,-67.2,0.39,65,94,95,,,,,,,,,,,Fantastic Men
-2026,Donovan Sheridan,Jameses-nfl,,n/a,11,4,10,0,1403.30,1529.81,16,0.286,0.02,0.10,-0.58,28,7.9,,0.423,0.137,0.86,80,1454.0,75.8,0.50,69,97,105,,,,,,,,,,,Turn On The JJettas
-2026,Greg Ebert,Jameses-nfl,,n/a,8,10,4,0,1508.01,1287.13,12,0.714,0.12,0.02,0.72,77,4.7,,0.597,-0.118,-1.78,4,1444.4,-157.3,1.19,88,104,89,,,,,,,,,,,Pain is a Circle
-2026,James McKenna,Jameses-nfl,,n/a,4,7,7,0,1402.00,1446.27,23,0.500,0.02,0.10,-0.59,28,8.0,,0.421,-0.079,-0.09,46,1454.1,-7.8,-1.87,3,97,100,,,,,,,,,,,Hit Squad
-2026,Kevin Mangan,Jameses-nfl,,n/a,9,10,4,0,1439.31,1310.56,18,0.714,0.03,0.06,-0.13,45,6.8,,0.483,-0.232,-1.59,6,1450.7,-140.1,-0.99,16,99,90,,,,,,,,,,,Butt Calves
-2026,Kyle McNulty,Jameses-nfl,,n/a,3,5,9,0,1371.52,1485.81,56,0.357,0.01,0.15,-0.97,17,8.9,,0.370,0.013,0.33,63,1456.9,28.9,-0.48,32,95,102,,,,,,,,,,,LOVELAND IS DOWN
-2026,Matt Abraham,Jameses-nfl,,n/a,10,5,9,0,1437.73,1582.58,13,0.357,0.03,0.06,-0.15,44,6.9,,0.480,0.123,1.49,93,1450.8,131.8,-0.97,17,99,109,,,,,,,,,,,Pengwinners
-2026,Sean Musser,Jameses-nfl,,n/a,1,7,7,0,1592.36,1570.18,70,0.500,0.40,0.01,1.77,96,2.1,,0.737,0.237,1.51,93,1436.8,133.4,1.76,96,110,109,,,,,,,,,,,The Lloyd Gibbs the Loid Takes
-2026,Trevor Carney,Jameses-nfl,,n/a,7,5,9,0,1314.83,1453.64,0,0.357,0.00,0.29,-1.68,5,10.7,,0.276,-0.081,-0.09,46,1462.0,-8.4,0.35,64,91,99,,,,,,,,,,,The Hall Monitor
-2026,Tyler Edwards,Jameses-nfl,,n/a,5,7,7,0,1527.31,1411.49,15,0.500,0.16,0.02,0.96,83,4.1,,0.629,0.129,-0.35,36,1442.7,-31.2,-0.88,19,105,98,,,,,,,,,,,TOADAL DOMINATION
+2026,Casey Mangan,Jameses-nfl,,,2,7,7,0,1506.21,1486.67,29,0.500,0.11,0.02,0.70,76,4.8,,0.594,0.094,0.48,68,1444.6,42.1,0.35,64,104,103,,,,,,,,,,,Kumbaya Malort
+2026,Connor Reed,Jameses-nfl,,,12,8,6,0,1536.27,1441.88,34,0.571,0.18,0.02,1.07,86,3.8,,0.644,0.072,0.00,50,1441.9,0.0,0.65,74,106,100,,,,,,,,,,,6 7
+2026,Danny Noonan,Jameses-nfl,,,6,9,5,0,1358.05,1390.88,24,0.643,0.01,0.18,-1.14,13,9.3,,0.348,-0.295,-0.76,22,1458.1,-67.2,0.39,65,94,95,,,,,,,,,,,Fantastic Men
+2026,Donovan Sheridan,Jameses-nfl,,,11,4,10,0,1403.30,1529.81,16,0.286,0.02,0.10,-0.58,28,7.9,,0.423,0.137,0.86,80,1454.0,75.8,0.50,69,97,105,,,,,,,,,,,Turn On The JJettas
+2026,Greg Ebert,Jameses-nfl,,,8,10,4,0,1508.01,1287.13,12,0.714,0.12,0.02,0.72,77,4.7,,0.597,-0.118,-1.78,4,1444.4,-157.3,1.19,88,104,89,,,,,,,,,,,Pain is a Circle
+2026,James McKenna,Jameses-nfl,,,4,7,7,0,1402.00,1446.27,23,0.500,0.02,0.10,-0.59,28,8.0,,0.421,-0.079,-0.09,46,1454.1,-7.8,-1.87,3,97,100,,,,,,,,,,,Hit Squad
+2026,Kevin Mangan,Jameses-nfl,,,9,10,4,0,1439.31,1310.56,18,0.714,0.03,0.06,-0.13,45,6.8,,0.483,-0.232,-1.59,6,1450.7,-140.1,-0.99,16,99,90,,,,,,,,,,,Butt Calves
+2026,Kyle McNulty,Jameses-nfl,,,3,5,9,0,1371.52,1485.81,56,0.357,0.01,0.15,-0.97,17,8.9,,0.370,0.013,0.33,63,1456.9,28.9,-0.48,32,95,102,,,,,,,,,,,LOVELAND IS DOWN
+2026,Matt Abraham,Jameses-nfl,,,10,5,9,0,1437.73,1582.58,13,0.357,0.03,0.06,-0.15,44,6.9,,0.480,0.123,1.49,93,1450.8,131.8,-0.97,17,99,109,,,,,,,,,,,Pengwinners
+2026,Sean Musser,Jameses-nfl,,,1,7,7,0,1592.36,1570.18,70,0.500,0.40,0.01,1.77,96,2.1,,0.737,0.237,1.51,93,1436.8,133.4,1.76,96,110,109,,,,,,,,,,,The Lloyd Gibbs the Loid Takes
+2026,Trevor Carney,Jameses-nfl,,,7,5,9,0,1314.83,1453.64,0,0.357,0.00,0.29,-1.68,5,10.7,,0.276,-0.081,-0.09,46,1462.0,-8.4,0.35,64,91,99,,,,,,,,,,,The Hall Monitor
+2026,Tyler Edwards,Jameses-nfl,,,5,7,7,0,1527.31,1411.49,15,0.500,0.16,0.02,0.96,83,4.1,,0.629,0.129,-0.35,36,1442.7,-31.2,-0.88,19,105,98,,,,,,,,,,,TOADAL DOMINATION
 2025,Tyler Edwards,Jameses-nfl,,1,4,5,9,0,1516.65,1539.26,16,0.357,0.13,0.02,0.79,79,4.6,-3.6,0.606,0.249,0.88,81,1472.8,66.5,0.80,79,103,105,,1,1,1,0,,,,,,TOADAL DOMINATION
 2025,Danny Noonan,Jameses-nfl,,2,11,8,6,0,1470.26,1557.09,27,0.571,0.03,0.06,-0.12,45,6.8,-4.8,0.484,-0.088,1.06,86,1477.0,80.1,0.77,78,100,105,,1,1,0,0,,,,,,Fantastic Men
 2025,Donovan Sheridan,Jameses-nfl,,3,10,11,3,0,1549.58,1323.58,15,0.786,0.28,0.01,1.44,92,2.9,0.1,0.692,-0.093,-1.94,3,1469.8,-146.2,0.40,65,105,90,,1,1,0,0,,,,,,Puka Round and Find Out
